@@ -1,0 +1,26 @@
+# Binaries
+fastlsp
+fastlsp-indexer
+cmd/indexer/indexer
+cmd/server/fastlsp
+/tmp/
+*.exe
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+
+# Test coverage
+coverage.out
+*.cover
+
+# SQLite databases (transient)
+*.db
+
+# Go
+go.work
